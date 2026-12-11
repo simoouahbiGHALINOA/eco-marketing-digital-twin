@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marketing-digital-twin",
+  "iv": "7ZhQBk8pxaRyjC9R",
+  "authTag": "ZPicYIXXJaBRk1OKPA9b9A",
+  "ciphertext": "-7Qzxs3FdGAd0Rr4mhp1iaP64yrBoLcCcePsUjMBWnUPLupbyjfGbycEF6_UI0KMrCWNbJI9Zba-Vz1j8tb8j7wU1RjPyszKcJH0oOhz8kyYCq1Jr1pWWenBBi93FcLH1zciYUDVF-za-6nMIg3en_uJg9LXmsdliv62H4x_Vaz9b4yR-YqtbMqpNV9yKeeF-ui5p2TaWVVAy5wSnZcCV9IjLhusSqhqwK5Fq6n4Gk2PjeDyJEPrECrGCKGECSZ3nVsJGuvbaQoZPyog1yIRJZdMjn21Va7Em4rtpfPJsh8tQb4i8OtajNZjI_NTOT9JyuOpdGjns2I8WDI9P7q-UPvXNvu8IXnpcnzT969_Cyx-1O8VuJrZ0-Rivw0LQyuOiscrFLx2VYZR0_gH1Zk2S6iYU1Rto3cAQUDwkCK_S8sSG7If0f91QPWwAvZ3muBOI81njm6KLoA4JZDOG8-SbHX60nqOfkNcxJKSLuonbkwYO0Nj3lLhLiqZvi5dtmpItdzjpzX8ADaYCk36263UL9idIsTvzRlW6NqvGHJMOEASepH6GQscGs57PQR29Cn5_koExs4T_ETgiIVXyoMU5-CZLByuaqQ_KJxbW2jFaQa27qMJaZcPxM9Agky79vJrtNY6Rv7xzNGXGD8WOgfOYXe7ZX9cwtgpR3YYXAIjY6bctFDPCTO2WJzx0GPrVZoYvNBehI-5L1Jy6r13uU7RfPlxoBqGanuNzbHm1Fz1c3kjrEpDVSJUstkY6hRj7XVUcXDoaw",
+  "encryptedAt": "2026-12-11T09:47:26.242Z"
+}
