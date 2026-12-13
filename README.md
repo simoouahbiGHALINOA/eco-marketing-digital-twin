@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-marketing-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-marketing-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-marketing-digital-twin/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Marketing Digital Twin** - ECO-SYS Marketing project focused on digital twin modeling, maintained in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-marketing-digital-twin/](https://simoouahbighalinoa.github.io/eco-marketing-digital-twin/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
